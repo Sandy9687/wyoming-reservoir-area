@@ -1,0 +1,12 @@
+pandas
+numpy
+geopandas
+shapely>=2.0
+rasterio
+pystac-client
+planetary-computer
+scipy
+requests
+matplotlib
+pillow
+jupyter
