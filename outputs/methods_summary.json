@@ -1,0 +1,18 @@
+{
+  "lidar_scored": 8,
+  "lidar_level_mae_median_m": 0.45499999999999996,
+  "lidar_storage_better": 6,
+  "radar_rho_median": 0.824,
+  "optical_rho_median": 0.947,
+  "radar_contrast_pct_median": 59.2,
+  "radar_contrast_pct_winter_median": 12.0,
+  "swot_mae_median_m": 0.13,
+  "icesat2_mae_median_m": 0.08,
+  "per_year_median": {
+    "Sentinel-2 (clear, May to Oct)": 17.0,
+    "Sentinel-1 radar (dates with contrast)": 11.4,
+    "SWOT (good quality)": 20.5,
+    "ICESat-2": 3.9
+  },
+  "show": "Pathfinder"
+}

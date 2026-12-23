@@ -10,3 +10,5 @@ requests
 matplotlib
 pillow
 jupyter
+h5py
+pyogrio
